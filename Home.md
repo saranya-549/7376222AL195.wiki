@@ -14,6 +14,10 @@ a.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/8e7804c0
 b.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/760df6b8-f9ac-4b4f-889e-6d458b1dbc92)
 c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372-9e1a-4bc2-81aa-12a03bbe8b3c)
 
+5.create expressjs
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/923a1bac-bf2b-465b-afb6-14ed609ed4c1)
+
+
 
 
 
