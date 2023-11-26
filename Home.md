@@ -10,7 +10,11 @@ Welcome to the 7376222AL195 wiki!
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/907d6dd3-7c75-4939-b830-d5216c9413ca)
 
 4.Angular Applications
-![image](https://github.com/saranya-549/7376222AL195/assets/152054618/8e7804c0-bb0f-4168-9408-9c0eae640205)
+a.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/8e7804c0-bb0f-4168-9408-9c0eae640205)
+b.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/760df6b8-f9ac-4b4f-889e-6d458b1dbc92)
+c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372-9e1a-4bc2-81aa-12a03bbe8b3c)
+
+
 
 
 
