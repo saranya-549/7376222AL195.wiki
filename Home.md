@@ -7,6 +7,6 @@ Welcome to the 7376222AL195 wiki!
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/1fdf2db5-89ed-41c2-8557-861d7de0b29d)
 
 3.Install npm using command npm install -g @angular/cli
-![image](https://github.com/saranya-549/7376222AL195/assets/152054618/f67d5ae1-293e-4c37-9c83-d145fc35e713)
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/907d6dd3-7c75-4939-b830-d5216c9413ca)
 
 
