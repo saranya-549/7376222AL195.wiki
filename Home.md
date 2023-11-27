@@ -27,6 +27,10 @@ c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372
 8.To insert database in mongodb
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/639ff18d-95db-4a8d-a3d8-2318d204e851)
 
+9.Setup Express Web Server
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/513d4a86-3beb-406d-9a9d-9f070c2640e6)
+
+
 
 
 
