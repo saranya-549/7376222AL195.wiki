@@ -36,6 +36,9 @@ b.
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/26007823-a924-4818-b109-45db9b0f2159)
 11.Installation of postman
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/c6ebb318-ed66-4998-a9d5-365234f0c8bc)
+12.post api
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/20f3ca60-0dc0-422a-bed7-39c8a18aadf7)
+
 
 
 
