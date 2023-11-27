@@ -21,6 +21,10 @@ c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372
 6.Installation of MongoDB
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/c7ed1185-ba93-481c-a561-4bbe328561a6)
 
+7.create collection in MONGOSH
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/155c723c-d30a-4366-ae68-506f1dfee7f1)
+
+
 
 
 
