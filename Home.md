@@ -30,6 +30,10 @@ c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372
 9.Setup Express Web Server
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/513d4a86-3beb-406d-9a9d-9f070c2640e6)
 
+10.Creating backend for app
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/8dc3d9bb-7618-4bfa-8c62-e8ba8408d54b)
+
+
 
 
 
