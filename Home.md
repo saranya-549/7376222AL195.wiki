@@ -24,6 +24,13 @@ c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372
 7.create collection in MONGOSH
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/155c723c-d30a-4366-ae68-506f1dfee7f1)
 
+8.to insert database in mongodb
+a.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/a1aed864-f5fa-4a9b-b812-ec090db8587d)
+b.
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/639ff18d-95db-4a8d-a3d8-2318d204e851)
+
+
+
 
 
 
