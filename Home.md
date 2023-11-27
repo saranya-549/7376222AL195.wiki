@@ -31,7 +31,13 @@ c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/513d4a86-3beb-406d-9a9d-9f070c2640e6)
 
 10.Creating backend for app
-![image](https://github.com/saranya-549/7376222AL195/assets/152054618/6c8b5626-7c71-4aad-bc3c-5f64721df808)
+a.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/6c8b5626-7c71-4aad-bc3c-5f64721df808)
+b.
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/26007823-a924-4818-b109-45db9b0f2159)
+11.Installation of postman
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/c6ebb318-ed66-4998-a9d5-365234f0c8bc)
+
+
 
 
 
