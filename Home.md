@@ -16,6 +16,11 @@ c.![image](https://github.com/saranya-549/7376222AL195/assets/152054618/9b55b372
 
 5.create expressjs
 ![image](https://github.com/saranya-549/7376222AL195/assets/152054618/923a1bac-bf2b-465b-afb6-14ed609ed4c1)
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/60cbe2c8-9362-4358-81b2-0133617fea34)
+
+6.Installation of MongoDB
+![image](https://github.com/saranya-549/7376222AL195/assets/152054618/c7ed1185-ba93-481c-a561-4bbe328561a6)
+
 
 
 
